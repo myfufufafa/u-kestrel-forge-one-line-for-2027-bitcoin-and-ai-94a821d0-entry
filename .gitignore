@@ -1,0 +1,5 @@
+# Kit files must never be committed (template §G: "tanpa file kit ter-commit").
+u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0-kit/
+kit.tar.gz
+kit2.bin
+__pycache__/
